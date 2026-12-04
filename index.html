@@ -86,15 +86,12 @@ main { padding: 14px var(--gut) 24px; display: grid; gap: 12px; }
 .rate { display: flex; align-items: baseline; gap: 6px; }
 .rate b { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 .rate span { color: var(--muted); font-size: 13px; }
-.facts { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 14px; }
-.facts dt { color: var(--muted); }
-.facts dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
 .none { color: var(--muted); font-size: 14px; padding: 4px 0; }
-.more { font-size: 13px; color: var(--muted); }
-.more summary { cursor: pointer; padding: 4px 0; }
-.more table { width: 100%; border-collapse: collapse; margin-top: 4px; font-variant-numeric: tabular-nums; }
-.more td { padding: 4px 0; border-top: 1px solid var(--line); }
-.more td:not(:first-child) { text-align: right; }
+/* все объявления сразу: курс — лимит */
+.ads { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.ads td { padding: 8px 0; border-top: 1px solid var(--line); }
+.ads td:first-child { font-weight: 600; }
+.ads td:last-child { text-align: right; color: var(--muted); }
 .acts { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 8px; margin-top: 2px; }
 .act { height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg);
        display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 14px; font-weight: 500;
@@ -144,7 +141,7 @@ main { padding: 14px var(--gut) 24px; display: grid; gap: 12px; }
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const P = {"v": 1, "iter": 310000, "salt": "mQjfpQkN2TffLvJCDJZfBQ==", "iv": "VWiLMpeKkMKFiS7x", "ct": "neLXZ6ftPNMj1baO+CxLQyyquVJ1dY6Ujg5jzTwtFtRHIGbBIERuDxlhPh7m+0OKPf0IIsHmxls//la512eVeaHo4yPmy9Ae8WQKXy0VDLPpH08zff4/vXHpn0RgcOhHJnRx3SH8Dz5IaqJOY0ttXBkliu/aJAdbyoobgBuMW/uAG0yPNAvffTzWP0cGxSsoyi/lCCrEFCbZnJG1BTXPqdoEzf1wHfUftz6zD3nynppMkEA5qxDsQCiGuj1HU0pdI3Q7uG/Whi87jgca192ZpO3KwXpSGtJo7AM5xKWrdtoz5kUfGhdtWFWwcx1g0FzVRtII/MVi3Cg/NRxltmu8+DmBkt+bjnGyU0A1TqQkS0jrnx/L7BnQJ3JwNIpvzFql6x4ikgMevGVkq0PQ9qTchaSuNVtidb9KSEgBxHu/DTHL7vqlqyty586kwIMClEXSniHGdSTsSoPW+Ks9SZ56r6lc1PtzBT1GNSFSuFORbYCtH+alp8y1636YfigVlaS5UQG0vSdQbMin8d/ywdgHdaWypbzyOE+1GRu1vJ6qcVoABd7m53bMJwjQgmsHbFs5SEoKQFaXO8TOYakDBSb8vbswrkfULWXwEl1yFBU47tikapc2qO1XUSk7mkHVAaa4m+vTqSk1izqOBiLKOfDCvbv4Lc6p39T+S+za7pN55/MGtcoictCqz63dytCu+DpedBSj4WJ6384LOf1VZdby1iP4qnD9EdT3XtKjUJr6lSXEONKjvfzxkUQ0dVItsWYapIJt0bf7Z3RTMLH2EaeDNz8l5eHUsJa7wFBTFLEYcG68kANGjG51GunXfEa8mjxlJoDo7U25+xoklGTXHvbGBNtPWea6gG9QEtlkihLPzItyZp1CN/tXA66BAyv04AZr6eNx4/BMRiYOK0Q1+KDAdVXLUqoMB1mTj0EpqRSViji6PnceZoupE+mkG/WbzPmdDZ3/gcNyCslsrFDZiI58pyQJc22DE3fS0dM3edjKyzLJsL5wb/a0AMaVqwFDrETX/nW9PCGuS/Yz3dhb0ZBqYv89j7/oNJHfRQh2HqhjB3OrLblavgiU2Gnq5+fR1gSndq2AqXG+tk6XKLccb6HFR+a/HK46qooTeRbUIopaFbLXpkBSeuyS0Q3w8F2TU8AB1TReGX4BXvx1J+iYk5Quav2h491tdENiIFKUCpfjBdVHbTwCZ3SZIDIqv16mM57IEO1TJomE2cDt0LlqUkJyxkMA1ahQVWcR6cOqreRNobJFkaTDw93hh+xQ7/40gg8ujw=="};
+const P = {"v": 1, "iter": 310000, "salt": "5rN+UNOUyBOju+yC6znNSQ==", "iv": "5d/oyIEJP42JSK7a", "ct": "WzJUbq03fNrgoyAMFtz3FSC6jukwLSDhJGsA//4sgY1qcW22H+c16fm1fo2KJF6m3jyuKm9+NpyCBADiUv7Tb5rIaYyjp+YfLisPZ/3+bSmKu0VsnqZdAn9vz8S7Cz9XdiX8d0RAqybiFgEJgZrVaUW6e9ttLBTs9U8cr6x7UsJ/sbxyXyp1kSzn3ednP0aub9wAYopfy211FjMIZWjhk5hX0BK0yKcCP4q9Jnq2yZGAPmsNzqzUEBuRVZBYQ8Pi6YU1Zv5T9ykcJ/sfcQjDTKTq8KXDH9/KziiyLkHUBFTkBZQbeDMJie55UOE+/Kz1xwnCZ6E+Gc3qYnrjWpfxb6CDBoA8Z97Y1gfK11m3njy53GoaZBqAKDqGFc6aFerSooqdrAdX3ZUXf0loGsLkS1w4ZM5iBC9ay0u4X9qD1j8tfeXg8tfBVgMtG++qiyYT43TuIKaRiINXFp3Fhiygnhddp+t0L5hCUPl4P+J9W/ho7zVX0kMrUFB54jGzrEpokkLFBjXQeExTY1r/L9SiOLNByo+2zz+W5xK78/XmSJotOuCn7XUqpll3Yn+9HmpM/sBi7MR0zE5Lhd9acL72IlRNsGhYjs18SNwQD0vN710ZKv9uPWgFAc4q+wyHfmAoXW+Sa29hjxdVOzUyshfSuLl5EYzPTLyESDAd0JpAtMfmeR1VmghB4AefHOdmwhDyxb5LIm6T6H0JKwgZTGIBagWsPWUjTnz+iIDKK1oG0rQl/WX+boWPprdx7GyOsUpuuYWixTw1VJ3SuatXOlSnL86J4NsFGgBWh7UDOT0E5VKy0Sw++SA4qrCABeaIkYci4UxIddt/o66z80YU8wLzcy2le7ZkRW97puf3q+Bi4xYfZ5WvXkfjA/VdrzBxYFZ9KHJgOevQGRtUaHWl+poFnpOVnA7y+I3AM9I45GftNDRPWP/eYULR9hxu7HfC4/lSg0AbnO6nURqYAMrtD6d5mFkeJe+cLr+zkfvtdZTTxmXntAUBrBRHi7e/CCqf9IfGfigdqvrltJZd9W+zABbVElpT34qVLLlaKnESCY7gqzCLvmS8NUdxnTJZFBJu+oaePfgkNYsoTUUJCRDvLMuwivEa6KaRSZo4RGVl4Z9OR2gyiu4mTU5cqsmUAT00/fhA+wd3YWp1OPJ0o0hEXaDwHfuBEx6IF5wfwGVgLqqAcwgZiMm5yrvgyjZy6ZChiBK6NYorCdoic0I6rDlaia7c1Vj/+vqIicMmBqzkbuMXAV4zCuZdc90ExdsPTwB83klIvQ=="};
 const HTX = 'https://www.htx.com/-/x/otc/v1';
 const KEY = 'cnd:pw';
 const $ = (s) => document.querySelector(s);
@@ -173,7 +170,7 @@ async function decrypt(pw) {
 }
 
 let DATA = null;
-const live = {};   // uid → { online, ads[], info, err }
+const live = {};   // uid → { online, ads[], err }
 let fOn = store.get('cnd:fOn') === '1', fAds = store.get('cnd:fAds') === '1';
 
 async function unlock(pw, remember) {
@@ -201,18 +198,16 @@ async function j(url) {
   return d.data;
 }
 async function fetchOne(c) {
-  const [ads, info, online] = await Promise.allSettled([
+  const [ads, online] = await Promise.allSettled([
     j(`${HTX}/data/trade-list/${c.uid}?tradeType=buy`),
-    j(`${HTX}/user/${c.uid}/info`),
     j(`${HTX}/user/online/${c.uid}`)]);
   // объявления контрагента на покупку USDT за юани: coinId 2 = USDT, currency 172 = CNY
   const list = ads.status === 'fulfilled'
     ? (ads.value || []).filter((a) => +a.coinId === 2 && +a.currency === 172).sort((a, b) => b.price - a.price) : [];
   live[c.uid] = {
     ads: list,
-    info: info.status === 'fulfilled' ? info.value : null,
     online: online.status === 'fulfilled' ? !!online.value : list.some((a) => a.isOnline),
-    err: ads.status === 'rejected' && info.status === 'rejected',
+    err: ads.status === 'rejected' && online.status === 'rejected',
   };
 }
 let busy = false, lastAt = null;
@@ -254,25 +249,18 @@ function card(c) {
   else {
     body = [
       el('div', { class: 'rate' }, el('b', {}, num(best.price, 2)), el('span', {}, 'CNY за 1 USDT')),
-      el('dl', { class: 'facts' },
-        el('dt', {}, 'Лимит'), el('dd', {}, `${num(best.minTradeLimit)} – ${num(best.maxTradeLimit)} CNY`)),
-      L.ads.length > 1 ? el('details', { class: 'more' },
-        el('summary', {}, `Ещё объявлений: ${L.ads.length - 1}`),
-        el('table', {}, ...L.ads.slice(1).map((a) => el('tr', {},
-          el('td', {}, num(a.price, 2)),
-          el('td', {}, `${num(a.minTradeLimit)} – ${num(a.maxTradeLimit)} CNY`))))) : null,
+      el('table', { class: 'ads' }, ...L.ads.map((a) => el('tr', {},
+        el('td', {}, num(a.price, 2)),
+        el('td', {}, `${num(a.minTradeLimit)} – ${num(a.maxTradeLimit)} CNY`)))),
     ];
   }
-  const info = L?.info;
-  const stats = info ? el('div', { class: 'more' },
-    `${num(info.tradeMonthCount)} сделок за месяц · выполняет ${num(info.buyCompleteRate, 1)}%`) : null;
 
   const acts = el('div', { class: 'acts' },
     c.tg ? el('a', { class: 'act tg', href: `https://t.me/${encodeURIComponent(c.tg)}`, target: '_blank', rel: 'noopener' }, 'Telegram') : null,
     c.wechat ? el('button', { class: 'act', onclick: () => copy(c.wechat, 'WeChat'), title: `WeChat: ${c.wechat}` }, 'WeChat') : null,
     el('a', { class: 'act', href: `https://www.htx.com/en-us/fiat-crypto/trader/${c.uid}`, target: '_blank', rel: 'noopener' }, 'HTX ↗'));
 
-  return el('article', { class: 'card' + (L && (!L.online || !best) ? ' idle' : '') }, head, ...body, stats, acts);
+  return el('article', { class: 'card' + (L && (!L.online || !best) ? ' idle' : '') }, head, ...body, acts);
 }
 
 function render() {
