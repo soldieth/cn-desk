@@ -71,7 +71,7 @@ header h1 { margin: 0; font-size: 18px; flex: 1; min-width: 0; }
 
 /* ── карточки: одна колонка на телефоне, сетка на широком ─────── */
 main { padding: 14px var(--gut) 24px; display: grid; gap: 12px; }
-@media (min-width: 720px)  { main { grid-template-columns: repeat(2, 1fr); } .sum { max-width: 720px; } }
+@media (min-width: 720px)  { main { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1100px) { main { grid-template-columns: repeat(3, 1fr); } }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px;
         display: flex; flex-direction: column; gap: 10px; }
@@ -144,7 +144,7 @@ main { padding: 14px var(--gut) 24px; display: grid; gap: 12px; }
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const P = {"v": 1, "iter": 310000, "salt": "9hQiKxET7HnGQdxEOSLPkw==", "iv": "56EXz/RIT5F8vgf5", "ct": "vjTo7D2WFFJfEeZxWiAMorQy4W6dWUPRzqNfM0r2EhPYdFFrRzPQoK15jUc79/Q1tQOfCqsI+QFvR+FoFQY0BNlegwuUq5V5yYTKaq3MJm3MEGgOOS0mr8/rwfq6QJFFYOZbriOATyn+6FT2dTiyJxVE28ZEIly7+pRbdAaTfwWJ+ABhddnSBzlmTvZu1JwjQZ3VCEAsgzrXkF48U0w863/d94dTnCJWwQwonpVhrefQkzXdrfhVfmev+vl8xIKLkh7RaCtfrsEB7I6zgV8H4oY4yomVNK4YoJlD9c443CnC8Ue1+kYaiu/lK9LJEg5nHVTpQbYxvbGZBhB8q5RGmeV5aoE3l5in7yUNZgJK3VUg9UT87JUsA5toApsvq2mRqCdWowY7wBqHEZWp38dAwl9AphEwS8MIAyfLMMb+jl4Xjq6IlB3wE8pLJ25wDoOAXmzur7XmvrfF3wUAIXBG55xJeOpSf9CLym02Fn4wyNx10f0KxieBGg5MMQKfUVvxl0wttXCnglLiaYMncjdRWKxAidqAvio8X8ftEFBMkOMdPhD4UcyINqP6TM+S0NFXOCqg5nWks2FPun3heq1U53C1mxnZau0z9bl8vDgHFGy0qQZsiNjj0EvOYfhhXT+4Er7E0/46VP9E6S/McSK3QxNcGnE3wROS3JsvEA1Fv1BeZFW3MINqJF9nansvgrq/1/C0mbrmss7fhq9iAST+OjYzvEsHE81s8IwSXB1SezbUH+msRKrMxk8II/RfMdZI/IqiehyvRjt9nb02daK8soAIGXgU1DJ0a6Ktvo2U93OePUR3WkzqD1DrvQDRJiZ7PtuTryIzbw0ZzqtUzcmpdY7tTu8E/8nKJP5tP0Z8+PYuCQgbhDxM8AeMqKiJWo/QncNShgK7llimNwafC8710aakIaB2DqCdEiuPX2AVXWYgO5AzwIhksU4nKTLjMyydyT/9LqQWyD13Jx3OpQsfb1kB27iECu8+jS79b5e2SMv4F2BG0vIId78PBKKhMOvt/yJxINWdkh7st2P/zKe1N8aEpFnB96nm1LCMFmgLZif44y2Gu6+8d+60LKWyKddUpyN3hs2pcH8Ml+2fDeaUzVlc3NnjVGDkJMYrc/N9HdjaikhpPZU/cHaZ812e7C3ilZkkN+Ew/UHnhT7mUL34CcY7A2YKMMl4W8ybdHFQPnA/FOzPgAjyZBdZO7QM1cbfNAbPR+pCC1D5K76JpMSTPVf3/2/DkFlGVHLTatfWM+wBez41tvUYrw8q8oCYJ+11+BZ2VYKwMlAr58IL4D8urhA9dNr3iaItWu9DW//rjITw7Nt5Qh2L7oxKuuTP/i3afLSgzfK9vBMLM6bmzPCSHI8d4xgJX3tXkVqvY6UQu4r8CFWlhu+eTC6qWcJviHSXQfP71CU/LjdmHqLkL5KaCPUh9bk="};
+const P = {"v": 1, "iter": 310000, "salt": "xO+vdtjDt+xutRlvcY7oGA==", "iv": "X7/0sBKq3AbEbqRH", "ct": "fGtSYE/rfRwxlVhT1rd4MY5Zu6ZqH4XA+ythTDBAxsHHCGhAi7sTnvrR/AByb65/zfhvTy/33hNxdHVqrXlHaWjrXAf/nJHLcIii1PVeCNpD4FHzrcKN4TDCr/cnRTXNvpih3xbq6HSh/sEnbCDxQCDThj/J9AUV5uzAu7VMn1qcLYYvR8pJjGNEoZPQbIukfqE4xEsLtxDDi64fVDk2KtFL1BUlN7IqYWsWBvghsytFdzz3jsqeLfVplSrUTQe9eRNePwepKjs9/GSznhLiM/Gbboys/TBiITfwuc6c3Ga7HgkGSVZntRqBymGy6RS2ADCTW8FyCsSAbF3Z5sYMPZ/vn/4K4l8m5+hMcQh/3CVp8V8eiJn02tG/+yLX0DTREzzhZLXkUiFTpaH7J3Kj7ipU9p4C3UP98i6FQjF+wHNqvvkyoFitbUgtmEARYdxF907rtrNwyNfWBtL+0+vDM224jo7dk+XauMZpJVOstKw1TjXBVYESetP7UTolgZREJn+r0SsF94yUz+3RMtKCTdYgVINIMDQz5hW7Sg5SYIwwlkq2z8Xk81W25zKyTf/btAcsM0xV4Q7yHk/tlIpBh/wOuGtGfBrLkTBdQzRU6ra3kjBs4uwj8o0NeQZVL2CjNSckcoSu1GgxOM5Dp/5NJaTnAul8nFgVJxHI8QRFmraOeKEurdJHMDlXKQ1Wo+oSrTEhi6gSGrloGpZoa4KWCbRP0FrVRoKsmtklTCGkpvabZ8AvPWrcyouxb0mCFeAnJejkjPtRtNtdGy8+F7wdBu+Tp4sK/evoq3CEIh9kzdrPANX+nBfiY7sergRq9rL7srY4DgWrNOFI+/i5MH/USN9OebU8h3flXKwy3vBRm3cNVW0NACt7FQ6zHYamUHVwA2/zvcDC1wZHz2y2DSeDKTDABI1ceTf0hzxcdcOPWv57gfCGkAgxZ5Cj/T46MZSkL6H9Q2M0tBQVUHg/eos3kw5Xf18plN+UOGEWAlzWATUeRfCAsToYwjk+jPNYUFuohVlQ/QU+kAnLCXgrsaqONUSuAlrSgK5ZrvOIGzZ8qqv95IXA+ZvpSEvUfxtXVBx+IOwXsurStyB6MEQfGzFCjHlG7k8TqHkasikCor4XjkOURn3iToMrYAmPDLfkru2UuyvmKPrgvTmmUo9e/OXi2MVxkSLG9z6LbSG6ni1entXZcBuD5RswvC0T0ONPL5K4TWjs31pKFNSEFo5ofjJqY5e/Iay/TDnjAygKP7C1WR/0+HHx+V9y4h5ZMJ+RH4ZDWh/Ax+82p9C7B255rQEpuQ/vfyyxc0XTI+YBwSEsSYNzpDFx//99vHE07GiuGZTqQOWzPwCqOiMypTqHppUoWnFClqW2EQG+aIggyPrQvTyI9+Fyuf/d1+NHYch1D3RauV6Ud1ysUCjkaY+q92jiuOC/mLQ="};
 const HTX = 'https://www.htx.com/-/x/otc/v1';
 const KEY = 'cnd:pw';
 const $ = (s) => document.querySelector(s);
@@ -285,18 +285,24 @@ function render() {
 
   const rows = DATA.cps.map((c) => ({ c, L: live[c.uid] }));
   const rank = ({ L }) => !L ? 4 : (L.online && L.ads.length) ? 0 : L.online ? 1 : L.ads.length ? 2 : 3;
-  rows.sort((a, b) => rank(a) - rank(b) || (b.L?.ads?.[0]?.price || 0) - (a.L?.ads?.[0]?.price || 0));
+  const bp = (r) => +(r.L?.ads?.[0]?.price || 0), bv = (r) => +(r.L?.ads?.[0]?.tradeCount || 0);
+  // при равном курсе выше тот, кто готов купить больше USDT — к нему проще уйти с крупной заявкой
+  rows.sort((a, b) => rank(a) - rank(b) || bp(b) - bp(a) || bv(b) - bv(a));
   const shown = rows.filter(({ L }) => (!fOn || L?.online) && (!fAds || L?.ads?.length));
   $('#list').replaceChildren(...(shown.length ? shown.map(({ c }) => card(c))
     : [el('p', { class: 'muted', style: 'grid-column:1/-1;text-align:center' }, 'Под фильтр никто не подходит')]));
 
   const loaded = rows.filter((r) => r.L);
   const onl = loaded.filter((r) => r.L.online).length;
-  const top = rows.find((r) => r.L?.online && r.L.ads.length);
+  // лучший курс среди онлайн с объявлениями; если он у нескольких — называем всех
+  const live_ = rows.filter((r) => r.L?.online && r.L.ads.length);
+  const best = live_.length ? Math.max(...live_.map(bp)) : null;
+  const tops = live_.filter((r) => bp(r) === best).map((r) => r.c.nick || r.c.name);
+  const who = !tops.length ? '' : tops.length <= 3 ? tops.join(', ') : `у ${tops.length} контрагентов`;
   $('#sum').replaceChildren(
     el('div', {}, el('b', {}, loaded.length ? `${onl} из ${rows.length}` : '…'), el('span', {}, 'онлайн')),
-    el('div', {}, el('b', {}, top ? num(top.L.ads[0].price, 2) : '—'),
-      el('span', {}, top ? `лучший курс · ${top.c.nick || top.c.name}` : 'лучший курс')));
+    el('div', {}, el('b', {}, best != null ? num(best, 2) : '—'),
+      el('span', {}, who ? `лучший курс · ${who}` : 'лучший курс')));
   $('#sub').textContent = (lastAt ? `курс на ${hhmm(lastAt)}` : 'загружаю курс…') + ` · список от ${DATA.made}`;
 }
 
